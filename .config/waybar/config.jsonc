@@ -1,0 +1,74 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 22,
+  "spacing": 0,
+  "margin-top": 0,
+  "margin-bottom": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+
+  // Note: If you use waybar-git with native Mango IPC, you can switch
+  // "dwl/tags" -> "mango/tags" (or universal "ext/workspaces").
+  "modules-left": [
+    "dwl/tags",
+    "dwl/window"
+  ],
+
+  "modules-center": [],
+
+  "modules-right": [
+    "mpris",
+    "custom/kblayout",
+    "pulseaudio",
+    "clock",
+    "tray"
+  ],
+
+  "custom/kblayout": {
+    "exec": "~/.config/mango/scripts/kb-layout.sh",
+    "interval": 1,
+    "tooltip": false
+  },
+
+  "dwl/tags": {
+    "num-tags": 9,
+    "disable-click": false,
+    "hide-vacant": false,
+    "tag-labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+  },
+
+  "dwl/window": {
+    "format": "[{layout}] {title}",
+    "max-length": 72,
+    "rewrite": {
+      "^\\[\\] $": ""
+    }
+  },
+
+  "mpris": {
+    "format": "{artist} - {title}",
+    "format-paused": "paused: {title}",
+    "max-length": 34,
+    "tooltip": false
+  },
+
+  "pulseaudio": {
+    "format": "vol {volume}%",
+    "format-muted": "muted",
+    "scroll-step": 5,
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "pavucontrol"
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "format-alt": "{:%a %d %b  %H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+
+  "tray": {
+    "icon-size": 14,
+    "spacing": 7
+  }
+}

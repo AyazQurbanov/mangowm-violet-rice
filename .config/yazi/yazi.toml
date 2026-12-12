@@ -1,0 +1,12 @@
+# ==============================================================================
+# Yazi — File Manager Config (Hidden Files Always Enabled)
+# Path on Linux: ~/.config/yazi/yazi.toml
+# ==============================================================================
+
+[mgr]
+show_hidden = true
+sort_by = "natural"
+sort_sensitive = false
+sort_dir_first = true
+linemode = "size"
+show_symlink = true

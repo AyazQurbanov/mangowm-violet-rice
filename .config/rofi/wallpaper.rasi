@@ -1,0 +1,89 @@
+/* ============================================================================
+ * Rofi — Wallpaper Picker with Thumbnails (Sharp 0px Corners)
+ * Path on Linux: ~/.config/rofi/wallpaper.rasi
+ * Trigger: Super + Shift + W
+ * ============================================================================ */
+
+* {
+  bg:          #161221f5;
+  bg-alt:      #211b31ff;
+  fg:          #e4def5ff;
+  fg-muted:    #7f7499ff;
+  accent:      #8a63d2ff;
+  accent-soft: #c4b5fdff;
+  border-col:  #2c2440ff;
+
+  font: "JetBrainsMono Nerd Font 10";
+  background-color: transparent;
+  text-color: @fg;
+  margin: 0px;
+  padding: 0px;
+}
+
+window {
+  width: 960px;
+  background-color: @bg;
+  border: 0px;
+  border-radius: 0px;
+  padding: 12px;
+}
+
+mainbox {
+  spacing: 12px;
+  children: [ "inputbar", "listview" ];
+}
+
+inputbar {
+  background-color: @bg-alt;
+  border: 0px;
+  border-radius: 0px;
+  padding: 8px 10px;
+  spacing: 8px;
+  children: [ "prompt", "entry" ];
+}
+
+prompt {
+  text-color: @accent-soft;
+}
+
+entry {
+  placeholder: "wallpaper...";
+  placeholder-color: @fg-muted;
+}
+
+listview {
+  columns: 4;
+  lines: 3;
+  cycle: true;
+  dynamic: true;
+  scrollbar: false;
+  layout: vertical;
+  spacing: 10px;
+}
+
+element {
+  orientation: vertical;
+  padding: 8px;
+  spacing: 6px;
+  border: 0px;
+  border-radius: 0px;
+  background-color: transparent;
+}
+
+element selected.normal {
+  background-color: @bg-alt;
+  border: 0px;
+  text-color: @accent-soft;
+}
+
+element-icon {
+  size: 190px;
+  horizontal-align: 0.5;
+  border-radius: 0px;
+}
+
+element-text {
+  horizontal-align: 0.5;
+  vertical-align: 0.5;
+  text-color: inherit;
+}

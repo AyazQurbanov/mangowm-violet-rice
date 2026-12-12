@@ -1,0 +1,90 @@
+/* ============================================================================
+ * Rofi — Nocturne Violet (Sharp 0px Corners, Minimalist List)
+ * Path on Linux: ~/.config/rofi/theme.rasi
+ * Used for: Super+Space / Super+D (drun) & Super+V (cliphist)
+ * ============================================================================ */
+
+* {
+  bg:          #161221f2;
+  bg-alt:      #211b31ff;
+  fg:          #e4def5ff;
+  fg-muted:    #7f7499ff;
+  accent:      #8a63d2ff;
+  accent-soft: #c4b5fdff;
+  border-col:  #2c2440ff;
+
+  font: "JetBrainsMono Nerd Font 10.5";
+  background-color: transparent;
+  text-color: @fg;
+  margin: 0px;
+  padding: 0px;
+}
+
+window {
+  width: 460px;
+  background-color: @bg;
+  border: 0px;
+  border-radius: 0px;
+  padding: 10px;
+}
+
+mainbox {
+  spacing: 10px;
+  children: [ "inputbar", "listview" ];
+}
+
+inputbar {
+  background-color: @bg-alt;
+  border: 0px;
+  border-radius: 0px;
+  padding: 8px 10px;
+  spacing: 8px;
+  children: [ "prompt", "entry" ];
+}
+
+prompt {
+  text-color: @accent-soft;
+}
+
+entry {
+  placeholder: "search...";
+  placeholder-color: @fg-muted;
+  cursor: text;
+}
+
+listview {
+  lines: 8;
+  columns: 1;
+  fixed-height: false;
+  scrollbar: false;
+  spacing: 2px;
+}
+
+element {
+  padding: 7px 10px;
+  border: 0px 0px 0px 2px;
+  border-color: transparent;
+  border-radius: 0px;
+}
+
+element normal.normal,
+element alternate.normal {
+  background-color: transparent;
+  text-color: @fg;
+}
+
+element selected.normal {
+  background-color: @bg-alt;
+  border-color: @accent;
+  text-color: @accent-soft;
+}
+
+element-icon {
+  size: 16px;
+  margin: 0px 8px 0px 0px;
+}
+
+element-text {
+  vertical-align: 0.5;
+  text-color: inherit;
+}
